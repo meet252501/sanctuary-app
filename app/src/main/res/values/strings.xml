@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Sanctuary</string>
+    <string name="shortcut_breathe_short">Breathe</string>
+    <string name="shortcut_breathe_long">Start Breathing</string>
+    <string name="shortcut_sleep_short">Sleep</string>
+    <string name="shortcut_sleep_long">Play Sleep Sounds</string>
+    <string name="widget_description">See a new affirmation on your home screen</string>
+</resources>

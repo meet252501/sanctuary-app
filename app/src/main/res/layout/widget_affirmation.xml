@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipToOutline="true">
+
+    <!-- Dynamic gradient background -->
+    <ImageView
+        android:id="@+id/widget_dynamic_bg"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:contentDescription="Background" />
+
+    <!-- Gold accent top border line -->
+    <View
+        android:id="@+id/widget_top_accent"
+        android:layout_width="60dp"
+        android:layout_height="2dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="18dp"
+        android:background="#D4AF37"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentStart="true" />
+
+    <!-- Content Container -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="20dp">
+
+        <!-- Header Row -->
+        <RelativeLayout
+            android:id="@+id/widget_header"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentTop="true">
+
+            <TextView
+                android:id="@+id/widget_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:layout_alignParentStart="true"
+                android:text="SANCTUARY"
+                android:textColor="#D4AF37"
+                android:textSize="10sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.25"/>
+
+            <ImageView
+                android:id="@+id/widget_favorite_btn"
+                android:layout_width="26dp"
+                android:layout_height="26dp"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:src="@android:drawable/btn_star_big_off"
+                android:contentDescription="Favorite"
+                android:tint="#D4AF37" />
+        </RelativeLayout>
+
+        <!-- Category pill -->
+        <TextView
+            android:id="@+id/widget_category"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/widget_header"
+            android:layout_marginTop="4dp"
+            android:text="DAILY AFFIRMATION"
+            android:textColor="#FFFFFF"
+            android:textSize="9sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.2"
+            android:alpha="0.6"/>
+
+        <!-- Main Affirmation Text — centered -->
+        <TextView
+            android:id="@+id/widget_quote"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:gravity="center"
+            android:text="&quot;Take a deep breath. You are exactly where you need to be.&quot;"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:fontFamily="serif"
+            android:textStyle="italic"
+            android:lineSpacingExtra="6dp"
+            android:lineSpacingMultiplier="1.15"/>
+
+        <!-- Footer Actions -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <ImageView
+                android:id="@+id/widget_breathe_btn"
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:src="@android:drawable/ic_popup_sync"
+                android:contentDescription="Breathe"
+                android:tint="#D4AF37"
+                android:alpha="0.9"/>
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_weight="1"/>
+
+            <ImageView
+                android:id="@+id/widget_refresh_btn"
+                android:layout_width="26dp"
+                android:layout_height="26dp"
+                android:src="@android:drawable/ic_menu_rotate"
+                android:contentDescription="New affirmation"
+                android:tint="#D4AF37"
+                android:alpha="0.9"/>
+        </LinearLayout>
+
+    </RelativeLayout>
+</RelativeLayout>
