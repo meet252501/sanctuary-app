@@ -19,3 +19,5 @@ debug.keystore
 debug.keystore.base64
 *.zip
 *.py
+gradle-8.4/
+.build-outputs/
